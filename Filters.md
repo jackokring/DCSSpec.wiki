@@ -11,3 +11,5 @@ The A2B pattern uses the unused 2 pole controls for invert filter balance and se
 The ABC relative frequency control when OFF becomes a parameter for a pre or postfix operation set of 2 depending on what would otherwise be the shape control of ABC. I think integral estimate and differential estimate from local context with the parameter being low or high pass pole.
 
 Still it seems to link in with the 18n+26 dBish strangeness. Maybe it's a nice filter? A pentagon of pots and three switches 4, 2, 4?
+
+That covers 29 of a possible 32 patterns as A2=2B and A22=2B2=22C. And this is where it gets to be strange.
