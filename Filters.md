@@ -4,10 +4,10 @@ It really is just a coincidence. The pattern A2B2C or A2B as a 3 or 5 pole with 
 
 The single pole ABC when on, can have x, sign*x^2, x^3 and limiter cubed as a function with the anti function post filter.
 
-If position C on the 3 pole then just one single pole pattern with options on the unused variables....
+If position C on the 3 pole then just one single pole pattern with options on the unused variables. So low filter, FM through zero modulation, C pole FM through zero a second time and a final pole (all poles low pass), make a good sound.
 
 The A2B pattern uses the unused 2 pole controls for invert filter balance and self drive cutoff with squared and root intensity.
 
-The ABC relative frequency control when OFF becomes a parameter for a pre or postfix operation set of 2 depending on what would otherwise be the shape control of ABC.
+The ABC relative frequency control when OFF becomes a parameter for a pre or postfix operation set of 2 depending on what would otherwise be the shape control of ABC. I think integral estimate and differential estimate from local context with the parameter being low or high pass pole.
 
-Still it seems to link in with the 18n+26 dBish strangeness.
+Still it seems to link in with the 18n+26 dBish strangeness. Maybe it's a nice filter? A pentagon of pots and three switches 4, 2, 4?
