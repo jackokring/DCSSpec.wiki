@@ -1,1 +1,13 @@
 Why this one?
+
+It really is just a coincidence. The pattern A2B2C or A2B as a 3 or 5 pole with ABC being the single pole. Or OFF instead of ABC for one pole less.
+
+The single pole ABC when on, can have x, sign*x^2, x^3 and limiter cubed as a function with the anti function post filter.
+
+If position C on the 3 pole then just one single pole pattern with options on the unused variables....
+
+The A2B pattern uses the unused 2 pole controls for invert filter balance and self drive cutoff with squared and root intensity.
+
+The ABC relative frequency control when OFF becomes a parameter for a pre or postfix operation set of 2 depending on what would otherwise be the shape control of ABC.
+
+Still it seems to link in with the 18n+26 dBish strangeness.
