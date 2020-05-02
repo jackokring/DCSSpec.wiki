@@ -1,1 +1,5 @@
-A physical concept.
+A physical concept. Consider the fact that there only appears to be 2D of spacial information in the isospin of particles. That can therefore be seen as flat. The 3D world plus a 2D world somehow parallel to it.
+
+Dimensional analysis of the universe when (theory to be tested) mass (M) has dimension of second per metre squared (TL^-2), neatly fits the 3D world total dimensional product to give units for gravity, and the 2D parallel has strange units in its "mass" over radius product field. The flat gravity is more like the units of nV per root Hz in op-amp noise figures.
+
+Considering that heavy things certainly maintain their location better than lighter things, the heavy things can be considered to conduct the noise of the lighter things by throwing them through the chaos of the three body problem. I'd also maybe expect flat electromagnetism to exist with this "noise or flat mass" playing a role in the modified flat dimensions. It would maybe be dark electromagnetism which moves between dark matter (or to be proven "flat matter").
