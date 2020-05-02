@@ -14,4 +14,4 @@ Still it seems to link in with the 18n+26 dBish strangeness. Maybe it's a nice f
 
 That covers 29 of a possible 32 patterns as A2=2B and A22=2B2=22C. And this is where it gets to be strange. Noise injection makes 2B noisier than A2 etc., and so there becomes a noise gain and other noise controls. For the FM mode the middle filter is the noise mixer.
 
-So 32 patterns and a noise source set of pots.
+So 32 patterns and a noise source set of pots. As anti noise is a generated noise on a threshold of local differential scopes magnified for impulse interpolation cancellation.
