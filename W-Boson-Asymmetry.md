@@ -1,0 +1,1 @@
+If the W+ and W- become their own antiparticles while still created in pairs, with charge inversion done twice because of spin 1/2+1/2=1, then an actual asymmetry for baryogenesis can be made due to different masses of each by a tiny amount. This would make them have different half-lives, and so lead to a different production of matter versus antimatter.
