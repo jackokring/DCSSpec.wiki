@@ -26,3 +26,9 @@ If M is T/L^2 then the first is a square of inverse energy in the gravity field,
 Some things are best analysed as a flat space without considering some high intrinsic relative velocity, and all the fails of expanding the collapsed dimension. The units change, but the effects happen just as they always do from the acceleration frame, without all the reference frame switching.
 
 Momentum is, therefore, 1/L (for some string correspondence) and time is M/L^2 (a particular consequence of a model of uncertainty). Another interesting thing with these units of mass is that the conservation of acceleration is related to the self-identity symmetry via Noether's theorem.
+
+## Bohr Magneton
+
+Considering that W+/W- might not be each others antiparticle (assuming they are their own and created in pairs) and they, therefore, could have different weights, they would have a centre of mass different from the centre of electric charge. This would introduce an angular momentum quantization of the charge centre rotating about the centre of their masses in a pair. This rotation would be a magnetic effect, and so align with the intrinsic magnetic dipole. This could go a long way to explaining the muon anomaly in its magnetic moment, by virtual pair production of W+/W- (to balance charge).
+
+Might be an interesting one.
