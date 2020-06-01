@@ -1,0 +1,5 @@
+The method of integration using differential weighted sums at one of the endpoints of a definite integral. As the function does not have to be split into small intervals over the whole range of integration, only differentials or estimates of differentials need calculation at endpoints.
+
+As the series is weighted, not all the infinite series of differential orders have to be calculated. For an estimate the algorithm uses 9 sample points. Also as any offset can make the integral monotonically increasing or decreasing, a base rectangle can be added or subtracted to make an absolute sign. This allows an inverted binary search of the endpoint from the integral value for a strength reduction of some algorithms.
+
+Hope you never find an endpoint where the integral is divisible by it for RSA factor cracking!
