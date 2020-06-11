@@ -1,0 +1,1 @@
+Homebrew seems like an interesting option beyond Android. There are good tools available, and having some framework to port might be an interesting challenge. As the SurfaceView might include some entertainment, it might be good to port it as a first project on the platform as homebrew when ready.
