@@ -11,4 +11,4 @@ To this goal a `720 by 240` surface landscape with the left being upper and the 
 * Esc - Select
 * Enter - Start
 
-For under specified sticks YY does Start, and when paused A does Select/Menu. Also when paused X does a META exit possibility for out of app context return to the OS, actually a map of Alt Gr.
+For under specified sticks YY does Start/Pause, and when paused A does Select/Menu. Also when paused X does a META exit possibility for out of app context return to the OS, actually a map of Alt Gr. Select is really just there to minimize the Pause menu.
