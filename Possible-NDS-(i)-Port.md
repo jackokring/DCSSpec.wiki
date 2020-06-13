@@ -1,6 +1,6 @@
 Homebrew seems like an interesting option beyond Android. There are good tools available, and having some framework to port might be an interesting challenge. As the SurfaceView might include some entertainment, it might be good to port it as a first project on the platform as homebrew when ready.
 
-To this goal a `720 by 240` surface landscape with the left being upper and the right lower is in design as part of the app. This should make an easy port for homebrew. Completed generic key handling along with some common joystick event processing.
+To this goal, a `256 by 384` surface landscape with the upper and lower is in design as part of the app. This should make an easy port for homebrew. Completed generic key handling along with some common joystick event processing.
 
 * A - Space
 * B - Alt Gr
