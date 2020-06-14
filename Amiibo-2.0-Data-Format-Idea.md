@@ -16,3 +16,5 @@ As the part signature could be found to match a CRC, fakes can be made, but as t
 Changing any data to make an untraced fake requires a full unlock set and the code is altered by the Batch Trace in blocks to kill this meta sign in the set collection.
 
 As the Code is the largest part of the data, it can be salted by the Batch number and run through a high strength public key.
+
+A twist would be to add a bit in the decrypt of the code which which made minor and restricted code be immediately available for `bugfix` updates although set signing would not be guaranteed. This limits the code to less inconsequential if installed as a test for use.
