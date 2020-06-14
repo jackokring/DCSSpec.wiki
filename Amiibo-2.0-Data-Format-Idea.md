@@ -1,12 +1,16 @@
 Cards should have a unique ID, and other information.
 
 * ID - unique
-* Batch Trace - a batch number salted by ID
+* Batch Trace - a batch number salted by ID and meta sign uses it for salt
 * Unlock - an unlock index code salted by ID
-* CRC - a total memory (including ID) CRC
+* CRC - a total memory (including ID, excluding Sign) CRC
 * Code - explained below ...
-* Sign - a sub select of bits from a signature excluding CRC where bit select depends on ID
+* Sign - a sub select of bits from a signature including CRC where bit select depends on ID
 
 This provides a normal experience with some tracing of duplication. The code section can include new data to collect over a series which makes a new character not included in the original game. This allows unlocking new characters not in the game and without electronic internet download.
 
 A second series of cards for example could be issued  based on unlocking the first complete set `code` for continued pocket money improvement. Batch Trace feedback could punish the distribution of "the best" new characters.
+
+As the part signature could be found to match a CRC, fakes can be made, but as the code itself on a complete set can contain a reduced signature of the set based on bit indexing from the Unlock set, code security of the next set is good, as only the next set will use this code.
+
+Changing any data to make an untraced fake requires a full unlock set and the code is altered by the Batch Trace in blocks to kill this meta sign in the set collection.
