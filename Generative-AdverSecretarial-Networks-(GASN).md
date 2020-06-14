@@ -3,3 +3,5 @@ Like a GAN but takes an idea about chess gaming to play the opponent at a step a
 [The Art of War](https://en.wikipedia.org/wiki/The_Art_of_War)
 
 The control of the explosion in imaginative paranoia and the abjective projection of confidence. Muscle abbs and arms and (h)a(u)l(l).
+
+(in)-(t)-mate, ultimate, ton(ate)? Long waves journey and time to chats?
