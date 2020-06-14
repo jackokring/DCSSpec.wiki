@@ -14,3 +14,5 @@ A second series of cards for example could be issued  based on unlocking the fir
 As the part signature could be found to match a CRC, fakes can be made, but as the code itself on a complete set can contain a reduced signature of the set based on bit indexing from the Unlock set, code security of the next set is good, as only the next set will use this code.
 
 Changing any data to make an untraced fake requires a full unlock set and the code is altered by the Batch Trace in blocks to kill this meta sign in the set collection.
+
+As the Code is the largest part of the data, it can be salted by the Batch number and run through a high strength public key.
