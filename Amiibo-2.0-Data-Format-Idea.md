@@ -17,4 +17,4 @@ Changing any data to make an untraced fake requires a full unlock set and the co
 
 As the Code is the largest part of the data, it can be salted by the Batch number and run through a high strength public key.
 
-A twist would be to add a bit in the decrypt of the code which which made minor and restricted code be immediately available for `bugfix` updates although set signing would not be guaranteed. This limits the code to less inconsequential if installed as a test for use and would need a sandbox check as a pseudo signature test.
+A twist would be to add a bit in the decrypt of the code which which made minor and restricted code be immediately available for `bugfix` updates although set signing would not be guaranteed. This limits the code to less inconsequential if installed as a test for use and would need a sandbox check as a pseudo signature test. To be sure it should not prevent you from scanning a real one in.
