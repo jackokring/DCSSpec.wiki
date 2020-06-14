@@ -7,3 +7,5 @@ The control of the explosion in imaginative paranoia and the abjective projectio
 (in)-(t)-mate, ultimate, ton(ate)? Long waves journey and time to chats? Newer shats wier thy ates!
 
 The post-anal(ytic(-o-cyte) of the imagiogen.
+
+The past historic tense, never to be undered the post with the cross post adding to the count of the congruagation.
